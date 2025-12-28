@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Sruti 💖</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  color:white;
+  text-align:center;
+  overflow:hidden;
+  background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+  background-size:400% 400%;
+  animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.hidden{display:none;}
+
+h1{
+  margin-top:30px;
+  font-size:2.8rem;
+  background:linear-gradient(90deg,#fff,#ffdee9,#fff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:shine 3s infinite;
+}
+
+@keyframes shine{
+  0%{opacity:0.8}
+  50%{opacity:1}
+  100%{opacity:0.8}
+}
+
+.subtitle{
+  font-size:1.3rem;
+  margin-bottom:10px;
+}
+
+.message{
+  max-width:700px;
+  margin:15px auto;
+  font-size:1.2rem;
+  line-height:1.6;
+  text-shadow:0 0 10px rgba(255,255,255,0.4);
+}
+
+/* Countdown */
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  margin-top:30px;
+  flex-wrap:wrap;
+}
+.box{
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(12px);
+  padding:20px;
+  border-radius:25px;
+  width:110px;
+  box-shadow:0 0 25px rgba(255,255,255,0.3);
+  animation:float 3s ease-in-out infinite;
+}
+@keyframes float{
+  50%{transform:translateY(-10px)}
+}
+
+/* Hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:18px;
+  animation:rise 7s linear infinite;
+}
+@keyframes rise{
+  from{transform:translateY(0) scale(0.8);opacity:1;}
+  to{transform:translateY(-110vh) scale(1.4);opacity:0;}
+}
+
+/* Sparkles */
+.sparkle{
+  position:fixed;
+  width:4px;
+  height:4px;
+  background:white;
+  border-radius:50%;
+  animation:spark 3s linear infinite;
+}
+@keyframes spark{
+  from{opacity:1;transform:scale(1);}
+  to{opacity:0;transform:scale(3);}
+}
+
+/* Love waves */
+.wave{
+  position:fixed;
+  width:200%;
+  height:200px;
+  bottom:-150px;
+  background:rgba(255,255,255,0.1);
+  border-radius:100%;
+  animation:waveMove 8s ease-in-out infinite;
+}
+@keyframes waveMove{
+  50%{transform:translateX(-20%) translateY(-20px);}
+}
+
+/* Gift */
+#gift{
+  font-size:100px;
+  cursor:pointer;
+  animation:bounce 1.4s infinite;
+}
+@keyframes bounce{
+  50%{transform:scale(1.2);}
+}
+
+/* Fireworks */
+.firework{
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:gold;
+  border-radius:50%;
+  animation:explode 1s linear;
+}
+@keyframes explode{
+  to{transform:scale(7);opacity:0;}
+}
+
+/* Photos */
+.photos img{
+  width:170px;
+  height:230px;
+  border-radius:22px;
+  margin:12px;
+  object-fit:cover;
+  box-shadow:0 0 30px rgba(255,255,255,0.4);
+}
+
+/* Start screen */
+#start{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  z-index:10;
+}
+#start button{
+  padding:15px 35px;
+  font-size:1.2rem;
+  border:none;
+  border-radius:40px;
+  background:white;
+  color:#ff4d6d;
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  50%{transform:scale(1.1);}
+/* ✍ Typewriter effect */
+.typewriter-line {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid rgba(255,255,255,0.7);
+  width: 0;
+  animation: typing 2.5s steps(40, end) forwards,
+             blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 50%, 100% { border-color: transparent; }
+  25%, 75% { border-color: rgba(255,255,255,0.7); }
+}
+
+/* delay helper */
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 2.8s; }
+.delay-3 { animation-delay: 5.4s; }
+.delay-4 { animation-delay: 8s; }
+
+
+}
+</style>
+</head>
+
+<body>
+
+<div id="start">
+  <h1>Hi Sruti 💖</h1>
+  <p>Tap once to enter my heart ✨</p>
+  <button onclick="begin()">Start 💕</button>
+</div>
+
+<audio id="music" src="song.mp3" loop></audio>
+
+<h1>Countdown to Your Birthday 💖</h1>
+<p class="subtitle">My Diya 🌸</p>
+
+<div class="message colorful-message">
+  <div class="typewriter-line delay-1">
+    I am very lucky to have you in my life.
+  </div>
+  <div class="typewriter-line delay-2">
+    You make my world more loving, charming,
+  </div>
+  <div class="typewriter-line delay-3">
+    and beautiful just by being in it ❤
+  </div>
+</div>
+<div id="countdown" class="countdown">
+  <div class="box"><h2 id="d">0</h2>Days</div>
+  <div class="box"><h2 id="h">0</h2>Hours</div>
+  <div class="box"><h2 id="m">0</h2>Minutes</div>
+  <div class="box"><h2 id="s">0</h2>Seconds</div>
+</div>
+
+<div id="giftBox" class="hidden">
+  <h2>🎉 Happy Birthday Diya ❤</h2>
+  <p>This gift is full of my love 💝</p>
+  <div id="gift">🎁</div>
+</div>
+
+<div id="surprise" class="hidden">
+  <h2>For You My Love 💕</h2>
+  <div>🍫 🍫 🍫</div>
+
+  <div class="message colorful-message">
+  <div class="typewriter-line delay-1">
+    I love you sweetheart 💖
+  </div>
+  <div class="typewriter-line delay-2">
+    Kuchupuchu 😘
+  </div>
+  <div class="typewriter-line delay-3">
+    Stay the same always.
+  </div>
+  <div class="typewriter-line delay-4">
+    Loving you with all my heart ❤
+  </div>
+</div>
+  <div class="photos">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+  </div>
+</div>
+
+<div class="wave"></div>
+
+<script>
+const birthday=new Date("2025-12-30T00:00:00").getTime();
+const music=document.getElementById("music");
+
+function begin(){
+  document.getElementById("start").style.display="none";
+  music.play();
+}
+
+setInterval(()=>{
+  const now=Date.now();
+  const diff=birthday-now;
+
+  if(diff<=0){
+    countdown.classList.add("hidden");
+    giftBox.classList.remove("hidden");
+    fireworks();
+    return;
+  }
+
+  d.innerText=Math.floor(diff/(1000*60*60*24));
+  h.innerText=Math.floor((diff/(1000*60*60))%24);
+  m.innerText=Math.floor((diff/(1000*60))%60);
+  s.innerText=Math.floor((diff/1000)%60);
+},1000);
+
+/* Hearts */
+setInterval(()=>{
+  const hrt=document.createElement("div");
+  hrt.className="heart";
+  hrt.innerHTML="❤";
+  hrt.style.left=Math.random()*100+"vw";
+  document.body.appendChild(hrt);
+  setTimeout(()=>hrt.remove(),7000);
+},400);
+
+/* Sparkles */
+setInterval(()=>{
+  const sp=document.createElement("div");
+  sp.className="sparkle";
+  sp.style.left=Math.random()*100+"vw";
+  sp.style.top=Math.random()*100+"vh";
+  document.body.appendChild(sp);
+  setTimeout(()=>sp.remove(),3000);
+},300);
+
+/* Fireworks */
+function fireworks(){
+  setInterval(()=>{
+    const f=document.createElement("div");
+    f.className="firework";
+    f.style.left=Math.random()*100+"vw";
+    f.style.top=Math.random()*100+"vh";
+    document.body.appendChild(f);
+    setTimeout(()=>f.remove(),1000);
+  },180);
+}
+
+gift.onclick=()=>{
+  surprise.classList.remove("hidden");
+};
+</script>
+
+</body>
+</html>
